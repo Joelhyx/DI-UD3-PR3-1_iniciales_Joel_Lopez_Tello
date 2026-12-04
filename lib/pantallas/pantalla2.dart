@@ -95,7 +95,7 @@ class Pantalla2 extends StatefulWidget {
 class _Pantalla2State extends State<Pantalla2> {
   static const int _base = 8;
   static const int _min = 8;
-  static const int _max = 15;
+  static const int _max = 14;
   static const int _puntosTotales = 12;
 
   List<ClaseRpg> _clases = [];
